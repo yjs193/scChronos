@@ -1,0 +1,8 @@
+geomloss
+numpy
+pandas
+pyyaml
+scikit-learn
+scipy
+torch>=2.0
+wandb
